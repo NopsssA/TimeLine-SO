@@ -1,0 +1,32 @@
+[
+  {
+    "titulo": "Evolución de los Sistemas Operacionales",
+    "descripcion": "Los sistemas operativos han evolucionado desde interfaces básicas de línea de comandos (1940s-1960s) hasta sistemas modernos con interfaz gráfica y capacidades multitarea.",
+    "imagen": "/imagens/SO.jpg"
+  },
+  {
+    "titulo": "Pre-Generación",
+    "descripcion": "1940s - mediados de 1950s -> Esta generación sentó las bases para el desarrollo de los primeros sistemas operativos que aparecerían en la primera generación.",
+    "imagen": "/imagens/Gen0.jpg"
+  },
+  {
+    "titulo": "Primera Generación",
+    "descripcion": "1945 - 1955 -> Esta generación automatizo cálculos complejos mediante hardware programable.",
+    "imagen": "/imagens/Gen1.jpg"
+  },
+  {
+    "titulo": "Segunda Generación",
+    "descripcion": "1955 - 1965 ->Esta generación automatizo la ejecución de trabajos con monitores residentes.",
+    "imagen": "/imagens/Gen2.jpg"
+  },
+  {
+    "titulo": "Tercera Generación",
+    "descripcion": "1965 - 1980 -> Esta generación uso eficiente de recursos mediante multiprogramación y tiempo compartido.",
+    "imagen": "/imagens/Gen3.jpg"
+  },
+  {
+    "titulo": "Cuarta Generación",
+    "descripcion": "1980 - Actualidad -> Esta generación logro realizar la conectividad global y computación omnipresente.",
+    "imagen": "/imagens/Gen4.jpg"
+  }
+]
